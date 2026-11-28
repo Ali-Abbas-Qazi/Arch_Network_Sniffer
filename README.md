@@ -26,6 +26,11 @@ A command-line packet sniffer written in Python with Scapy. It captures live tra
 
 </div>
 
+<p align="center">
+  <img src="screenshots/04_live_capture.png" alt="Live packet capture" width="90%">
+  <br><sub>Live capture showing HTTPS, DNS and UDP traffic with IPs, ports, flags and payloads.</sub>
+</p>
+
 ---
 
 ## Table of Contents
@@ -131,6 +136,16 @@ The clearest test was the 100-packet capture, which was saved and opened in Wire
 | DNS | 22 | 22 | Yes |
 | HTTP | 12 | 12 | Yes |
 | HTTPS | 66 | 66 | Yes |
+
+<p align="center">
+  <img src="screenshots/07_http_plaintext.png" alt="Plaintext HTTP request" width="90%">
+  <br><sub>A plain HTTP request and response — the path, headers and server software are fully readable.</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/09_wireshark.png" alt="Wireshark verification" width="90%">
+  <br><sub>The saved 100-packet capture opened in Wireshark, matching the tool's counts exactly.</sub>
+</p>
 
 Full screenshots and analysis are in the report (`report/` folder).
 
